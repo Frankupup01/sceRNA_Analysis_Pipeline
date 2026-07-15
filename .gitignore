@@ -1,0 +1,25 @@
+# macOS 隐藏文件
+.DS_Store
+**/.DS_Store
+
+# Python 缓存文件
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 虚拟环境
+venv/
+env/
+.conda/
+
+# 忽略真实的大型数据和分析结果（防止撑爆 GitHub 仓库）
+# 但允许提交示例数据和占位文件
+data/raw/*.csv
+!data/raw/example_features_length.csv
+results/h5ad/*.h5ad
+results/DEG/*.tsv
+results/figures/*.png
+results/cluster/*.tsv
+results/mean/*.tsv
+results/erna_count/*.tsv
+results/Serna_count/*.tsv
