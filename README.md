@@ -7,6 +7,8 @@
 ## Overview
 This repository contains the standardized upstream and downstream analysis pipeline for single-cell enhancer RNA (sceRNA) and super-enhancer RNA (seRNA) data. The pipeline is designed to process raw count matrices, perform quality control, normalize data to true TPM, and identify cluster-specific marker genes using both known cell type annotations and unsupervised Leiden clustering.
 
+**Copyright & Attribution** This analytical pipeline was developed and is maintained by the bioinformatics research team at **Southwest Jiaotong University** (Yukun Li, Zhiyun Guo, and Facheng Chen). It serves as the core framework for the sceRNAdb platform. The source code is provided under the MIT License. We kindly request that researchers correctly cite our associated publications and database when utilizing this pipeline in their work.
+
 ## Repository Structure
 ```text
 sceRNA_Analysis_Pipeline/
